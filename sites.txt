@@ -163,6 +163,7 @@ ceskatelevize
 cgtn
 charlierose
 chilloutzone
+chingari
 chzzk
 cielotv.it
 cinetecamilano
@@ -172,6 +173,7 @@ ciscolivesearch
 ciscolivesession
 ciscowebex
 cjsw
+clapper
 clipchamp
 cloudflarestream
 cloudycdn
@@ -296,6 +298,8 @@ footyroom
 formula1
 fox
 fox9
+foxnews
+foxsports
 fptplay
 francaisfacile
 franceculture
@@ -424,6 +428,7 @@ ixigua
 jamendo
 jiosaavn
 joj
+josh
 jove
 jstream
 jtbc
@@ -443,6 +448,7 @@ kompasvideo
 kth
 ku6
 kukululive
+kwai
 la7.it
 laracasts
 lastfm
@@ -457,6 +463,7 @@ lecturiodecourse
 lefigarovideoembed
 lefigarovideosection
 lego
+lemon8
 lemonde
 leplaylist
 liability
@@ -491,6 +498,7 @@ manyvids
 maoritv
 massengeschmack.tv
 masters
+mastodon
 matchitv
 matchtv
 mave
@@ -565,6 +573,7 @@ nateprogram
 nationalgeographictv
 naver
 nbc
+nbcnews
 nbcolympics
 nbcstations
 ndr
@@ -596,6 +605,7 @@ nick.com
 niconico
 niconicochannelplus
 nicovideo
+nimo
 ninaprotocol
 nintendo
 nitter
@@ -628,6 +638,7 @@ nzonscreen
 nzz
 ocw.mit.edu
 odnoklassniki
+odysee
 oftv
 olympicsreplay
 omnyfm
@@ -721,6 +732,7 @@ radiozetpodcast
 radlive
 rai
 raicultura
+rainews
 raiplay
 raiplaysound
 raisudtirol
@@ -796,6 +808,7 @@ senate.gov
 servus
 seznamzpravy
 shahid
+sharechat
 sharepoint
 shemaroome
 shiey
@@ -814,6 +827,7 @@ slideshare
 slideslive
 slutload
 smotrim
+snackvideo
 snapchatspotlight
 softwhiteunderbelly
 sohu
@@ -905,6 +919,7 @@ thisamericanlife
 thisoldhouse
 thisvid
 thisvidmember
+threads
 threespeak
 tlc
 tmz
@@ -917,6 +932,8 @@ toongoggles
 tou.tv
 toutiao
 travelchannel
+triller
+trovo
 trtcocukvideo
 trtworld
 trueid
@@ -1032,6 +1049,7 @@ weversemedia
 weversemediatab
 weversemoment
 wevidi
+whatsapp
 whyp
 wikimedia.org
 wimbledon
@@ -1080,17 +1098,3 @@ zhihu
 zingmp3
 zoom
 zype
-whatsapp
-threads
-mastodon
-odysee
-clapper
-triller
-kwai
-josh
-sharechat
-chingari
-snackvideo
-lemon8
-trovo
-nimo
