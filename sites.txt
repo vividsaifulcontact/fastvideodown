@@ -163,7 +163,6 @@ ceskatelevize
 cgtn
 charlierose
 chilloutzone
-chingari
 chzzk
 cielotv.it
 cinetecamilano
@@ -173,7 +172,6 @@ ciscolivesearch
 ciscolivesession
 ciscowebex
 cjsw
-clapper
 clipchamp
 cloudflarestream
 cloudycdn
@@ -448,7 +446,6 @@ kompasvideo
 kth
 ku6
 kukululive
-kwai
 la7.it
 laracasts
 lastfm
@@ -932,7 +929,6 @@ toongoggles
 tou.tv
 toutiao
 travelchannel
-triller
 trovo
 trtcocukvideo
 trtworld
